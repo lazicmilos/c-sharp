@@ -1,33 +1,35 @@
-﻿namespace ispravka_kontrolni2
+﻿using ispravka_kontrolni3;
+using System;
+using System.IO;
+namespace ispravka_kontrolni3
 {
-    class Proizvod
+    class BankovniRacun
     {
-        public string naziv;
-        public double cena;
-        public Proizvod(string naziv, double cena)
+        private double stanje;
+        public double Stanje
         {
-            this.naziv = naziv;
-            this.cena = cena;
+            get { return stanje; }
+            set
+            {
+                if (value >= 0)
+                {
+                    stanje = value;
+                }
+                else
+                {
+                    Console.Write("Stanje ne moze biti manje od 0");
+                }
+            }
         }
-        public void Ispis()
-        {
-            Console.WriteLine("Naziv proizvoda:" + naziv);
-            Console.WriteLine("Cena proizvoda:" + cena);
-        }
+
     }
+
     internal class Program
     {
         static void Main(string[] args)
         {
-            Proizvod p1 = new Proizvod("Prozor", 5000);
-            Proizvod p2 = new Proizvod("Monitor", 6000);
-            Proizvod p3 = new Proizvod("Mis", 1200);
-            double ukupno = p1.cena + p2.cena + p3.cena;
-            p1.Ispis();
-            p2.Ispis();
-            p3.Ispis();
-            Console.WriteLine("Ukupna cena sva tri proizvoda je :" + ukupno);
-
+        BankovniRacun racun = new BankovniRacun();
+        Console.WriteLine("Stanje racuna je: "+racun.Stanje);
         }
     }
 }
