@@ -1,35 +1,26 @@
-﻿using ispravka_kontrolni3;
-using System;
-using System.IO;
-namespace ispravka_kontrolni3
+﻿using System.Security.Cryptography.X509Certificates;
+
+namespace isrpavka_kontrolni4
 {
-    class BankovniRacun
+    class Student
     {
-        private double stanje;
-        public double Stanje
+        public string ime;
+        public static int brojStudenata = 0;
+        public Student(string ime)
         {
-            get { return stanje; }
-            set
-            {
-                if (value >= 0)
-                {
-                    stanje = value;
-                }
-                else
-                {
-                    Console.Write("Stanje ne moze biti manje od 0");
-                }
-            }
+            this.ime = ime;
+            brojStudenata++;
         }
-
     }
-
+  
     internal class Program
     {
         static void Main(string[] args)
         {
-        BankovniRacun racun = new BankovniRacun();
-        Console.WriteLine("Stanje racuna je: "+racun.Stanje);
+            Student s1 = new Student("Marko");
+            Student s2 = new Student("Milos");
+            Student s3 = new Student("Zarko");
+            Console.WriteLine("Ukupno ima :" +Student.brojStudenata);
         }
     }
 }
