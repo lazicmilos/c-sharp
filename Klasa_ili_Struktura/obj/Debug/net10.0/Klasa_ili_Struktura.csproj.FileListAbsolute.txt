@@ -1,0 +1,16 @@
+D:\programiranje\C#\Klasa_ili_Struktura\bin\Debug\net10.0\Klasa_ili_Struktura.exe
+D:\programiranje\C#\Klasa_ili_Struktura\bin\Debug\net10.0\Klasa_ili_Struktura.deps.json
+D:\programiranje\C#\Klasa_ili_Struktura\bin\Debug\net10.0\Klasa_ili_Struktura.runtimeconfig.json
+D:\programiranje\C#\Klasa_ili_Struktura\bin\Debug\net10.0\Klasa_ili_Struktura.runtimeconfig.dev.json
+D:\programiranje\C#\Klasa_ili_Struktura\bin\Debug\net10.0\Klasa_ili_Struktura.dll
+D:\programiranje\C#\Klasa_ili_Struktura\bin\Debug\net10.0\Klasa_ili_Struktura.pdb
+D:\programiranje\C#\Klasa_ili_Struktura\obj\Debug\net10.0\Klasa_ili_Struktura.GeneratedMSBuildEditorConfig.editorconfig
+D:\programiranje\C#\Klasa_ili_Struktura\obj\Debug\net10.0\Klasa_ili_Struktura.AssemblyInfoInputs.cache
+D:\programiranje\C#\Klasa_ili_Struktura\obj\Debug\net10.0\Klasa_ili_Struktura.AssemblyInfo.cs
+D:\programiranje\C#\Klasa_ili_Struktura\obj\Debug\net10.0\Klasa_ili_Struktura.csproj.CoreCompileInputs.cache
+D:\programiranje\C#\Klasa_ili_Struktura\obj\Debug\net10.0\Klasa_ili_Struktura.dll
+D:\programiranje\C#\Klasa_ili_Struktura\obj\Debug\net10.0\refint\Klasa_ili_Struktura.dll
+D:\programiranje\C#\Klasa_ili_Struktura\obj\Debug\net10.0\Klasa_ili_Struktura.pdb
+D:\programiranje\C#\Klasa_ili_Struktura\obj\Debug\net10.0\Klasa_ili_Struktura.genruntimeconfig.cache
+D:\programiranje\C#\Klasa_ili_Struktura\obj\Debug\net10.0\ref\Klasa_ili_Struktura.dll
+D:\programiranje\C#\Klasa_ili_Struktura\obj\Debug\net10.0\Klasa_il.7841A04C.Up2Date
