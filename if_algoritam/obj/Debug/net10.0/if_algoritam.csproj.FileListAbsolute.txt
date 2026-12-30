@@ -1,0 +1,16 @@
+D:\programiranje\C#\if_algoritam\bin\Debug\net10.0\if_algoritam.exe
+D:\programiranje\C#\if_algoritam\bin\Debug\net10.0\if_algoritam.deps.json
+D:\programiranje\C#\if_algoritam\bin\Debug\net10.0\if_algoritam.runtimeconfig.json
+D:\programiranje\C#\if_algoritam\bin\Debug\net10.0\if_algoritam.runtimeconfig.dev.json
+D:\programiranje\C#\if_algoritam\bin\Debug\net10.0\if_algoritam.dll
+D:\programiranje\C#\if_algoritam\bin\Debug\net10.0\if_algoritam.pdb
+D:\programiranje\C#\if_algoritam\obj\Debug\net10.0\if_algoritam.GeneratedMSBuildEditorConfig.editorconfig
+D:\programiranje\C#\if_algoritam\obj\Debug\net10.0\if_algoritam.AssemblyInfoInputs.cache
+D:\programiranje\C#\if_algoritam\obj\Debug\net10.0\if_algoritam.AssemblyInfo.cs
+D:\programiranje\C#\if_algoritam\obj\Debug\net10.0\if_algoritam.csproj.CoreCompileInputs.cache
+D:\programiranje\C#\if_algoritam\obj\Debug\net10.0\if_algoritam.dll
+D:\programiranje\C#\if_algoritam\obj\Debug\net10.0\refint\if_algoritam.dll
+D:\programiranje\C#\if_algoritam\obj\Debug\net10.0\if_algoritam.pdb
+D:\programiranje\C#\if_algoritam\obj\Debug\net10.0\if_algoritam.genruntimeconfig.cache
+D:\programiranje\C#\if_algoritam\obj\Debug\net10.0\ref\if_algoritam.dll
+D:\programiranje\C#\if_algoritam\obj\Debug\net10.0\if_algor.5B774709.Up2Date
