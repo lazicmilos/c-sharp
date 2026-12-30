@@ -1,0 +1,16 @@
+D:\programiranje\C#\klasa-pas\bin\Debug\net10.0\klasa-pas.exe
+D:\programiranje\C#\klasa-pas\bin\Debug\net10.0\klasa-pas.deps.json
+D:\programiranje\C#\klasa-pas\bin\Debug\net10.0\klasa-pas.runtimeconfig.json
+D:\programiranje\C#\klasa-pas\bin\Debug\net10.0\klasa-pas.runtimeconfig.dev.json
+D:\programiranje\C#\klasa-pas\bin\Debug\net10.0\klasa-pas.dll
+D:\programiranje\C#\klasa-pas\bin\Debug\net10.0\klasa-pas.pdb
+D:\programiranje\C#\klasa-pas\obj\Debug\net10.0\klasa-pas.GeneratedMSBuildEditorConfig.editorconfig
+D:\programiranje\C#\klasa-pas\obj\Debug\net10.0\klasa-pas.AssemblyInfoInputs.cache
+D:\programiranje\C#\klasa-pas\obj\Debug\net10.0\klasa-pas.AssemblyInfo.cs
+D:\programiranje\C#\klasa-pas\obj\Debug\net10.0\klasa-pas.csproj.CoreCompileInputs.cache
+D:\programiranje\C#\klasa-pas\obj\Debug\net10.0\klasa-pas.dll
+D:\programiranje\C#\klasa-pas\obj\Debug\net10.0\refint\klasa-pas.dll
+D:\programiranje\C#\klasa-pas\obj\Debug\net10.0\klasa-pas.pdb
+D:\programiranje\C#\klasa-pas\obj\Debug\net10.0\klasa-pas.genruntimeconfig.cache
+D:\programiranje\C#\klasa-pas\obj\Debug\net10.0\ref\klasa-pas.dll
+D:\programiranje\C#\klasa-pas\obj\Debug\net10.0\klasa-pas.csproj.Up2Date
