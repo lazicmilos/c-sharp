@@ -1,0 +1,16 @@
+D:\programiranje\C#\if_algoritam_niz\bin\Debug\net10.0\if_algoritam_niz.exe
+D:\programiranje\C#\if_algoritam_niz\bin\Debug\net10.0\if_algoritam_niz.deps.json
+D:\programiranje\C#\if_algoritam_niz\bin\Debug\net10.0\if_algoritam_niz.runtimeconfig.json
+D:\programiranje\C#\if_algoritam_niz\bin\Debug\net10.0\if_algoritam_niz.runtimeconfig.dev.json
+D:\programiranje\C#\if_algoritam_niz\bin\Debug\net10.0\if_algoritam_niz.dll
+D:\programiranje\C#\if_algoritam_niz\bin\Debug\net10.0\if_algoritam_niz.pdb
+D:\programiranje\C#\if_algoritam_niz\obj\Debug\net10.0\if_algoritam_niz.GeneratedMSBuildEditorConfig.editorconfig
+D:\programiranje\C#\if_algoritam_niz\obj\Debug\net10.0\if_algoritam_niz.AssemblyInfoInputs.cache
+D:\programiranje\C#\if_algoritam_niz\obj\Debug\net10.0\if_algoritam_niz.AssemblyInfo.cs
+D:\programiranje\C#\if_algoritam_niz\obj\Debug\net10.0\if_algoritam_niz.csproj.CoreCompileInputs.cache
+D:\programiranje\C#\if_algoritam_niz\obj\Debug\net10.0\if_algoritam_niz.dll
+D:\programiranje\C#\if_algoritam_niz\obj\Debug\net10.0\refint\if_algoritam_niz.dll
+D:\programiranje\C#\if_algoritam_niz\obj\Debug\net10.0\if_algoritam_niz.pdb
+D:\programiranje\C#\if_algoritam_niz\obj\Debug\net10.0\if_algoritam_niz.genruntimeconfig.cache
+D:\programiranje\C#\if_algoritam_niz\obj\Debug\net10.0\ref\if_algoritam_niz.dll
+D:\programiranje\C#\if_algoritam_niz\obj\Debug\net10.0\if_algor.499B6B6E.Up2Date

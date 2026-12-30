@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "if_algoritam_niz/1.0.0": {
+        "runtime": {
+          "if_algoritam_niz.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "if_algoritam_niz/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
