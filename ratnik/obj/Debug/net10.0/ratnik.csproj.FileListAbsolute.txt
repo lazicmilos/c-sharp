@@ -1,0 +1,16 @@
+D:\programiranje\C#\ratnik\bin\Debug\net10.0\ratnik.exe
+D:\programiranje\C#\ratnik\bin\Debug\net10.0\ratnik.deps.json
+D:\programiranje\C#\ratnik\bin\Debug\net10.0\ratnik.runtimeconfig.json
+D:\programiranje\C#\ratnik\bin\Debug\net10.0\ratnik.runtimeconfig.dev.json
+D:\programiranje\C#\ratnik\bin\Debug\net10.0\ratnik.dll
+D:\programiranje\C#\ratnik\bin\Debug\net10.0\ratnik.pdb
+D:\programiranje\C#\ratnik\obj\Debug\net10.0\ratnik.GeneratedMSBuildEditorConfig.editorconfig
+D:\programiranje\C#\ratnik\obj\Debug\net10.0\ratnik.AssemblyInfoInputs.cache
+D:\programiranje\C#\ratnik\obj\Debug\net10.0\ratnik.AssemblyInfo.cs
+D:\programiranje\C#\ratnik\obj\Debug\net10.0\ratnik.csproj.CoreCompileInputs.cache
+D:\programiranje\C#\ratnik\obj\Debug\net10.0\ratnik.dll
+D:\programiranje\C#\ratnik\obj\Debug\net10.0\refint\ratnik.dll
+D:\programiranje\C#\ratnik\obj\Debug\net10.0\ratnik.pdb
+D:\programiranje\C#\ratnik\obj\Debug\net10.0\ratnik.genruntimeconfig.cache
+D:\programiranje\C#\ratnik\obj\Debug\net10.0\ref\ratnik.dll
+D:\programiranje\C#\ratnik\obj\Debug\net10.0\ratnik.csproj.Up2Date
