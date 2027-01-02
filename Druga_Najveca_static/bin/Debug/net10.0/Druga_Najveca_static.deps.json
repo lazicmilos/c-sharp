@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Druga_Najveca_static/1.0.0": {
+        "runtime": {
+          "Druga_Najveca_static.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Druga_Najveca_static/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

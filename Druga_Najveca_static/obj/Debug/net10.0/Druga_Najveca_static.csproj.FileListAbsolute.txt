@@ -1,0 +1,16 @@
+D:\programiranje\C#\Druga_Najveca_static\obj\Debug\net10.0\Druga_Najveca_static.GeneratedMSBuildEditorConfig.editorconfig
+D:\programiranje\C#\Druga_Najveca_static\obj\Debug\net10.0\Druga_Najveca_static.AssemblyInfoInputs.cache
+D:\programiranje\C#\Druga_Najveca_static\obj\Debug\net10.0\Druga_Najveca_static.AssemblyInfo.cs
+D:\programiranje\C#\Druga_Najveca_static\obj\Debug\net10.0\Druga_Najveca_static.csproj.CoreCompileInputs.cache
+D:\programiranje\C#\Druga_Najveca_static\bin\Debug\net10.0\Druga_Najveca_static.exe
+D:\programiranje\C#\Druga_Najveca_static\bin\Debug\net10.0\Druga_Najveca_static.deps.json
+D:\programiranje\C#\Druga_Najveca_static\bin\Debug\net10.0\Druga_Najveca_static.runtimeconfig.json
+D:\programiranje\C#\Druga_Najveca_static\bin\Debug\net10.0\Druga_Najveca_static.runtimeconfig.dev.json
+D:\programiranje\C#\Druga_Najveca_static\bin\Debug\net10.0\Druga_Najveca_static.dll
+D:\programiranje\C#\Druga_Najveca_static\bin\Debug\net10.0\Druga_Najveca_static.pdb
+D:\programiranje\C#\Druga_Najveca_static\obj\Debug\net10.0\Druga_Najveca_static.dll
+D:\programiranje\C#\Druga_Najveca_static\obj\Debug\net10.0\refint\Druga_Najveca_static.dll
+D:\programiranje\C#\Druga_Najveca_static\obj\Debug\net10.0\Druga_Najveca_static.pdb
+D:\programiranje\C#\Druga_Najveca_static\obj\Debug\net10.0\Druga_Najveca_static.genruntimeconfig.cache
+D:\programiranje\C#\Druga_Najveca_static\obj\Debug\net10.0\ref\Druga_Najveca_static.dll
+D:\programiranje\C#\Druga_Najveca_static\obj\Debug\net10.0\Druga_Na.07C9D567.Up2Date
