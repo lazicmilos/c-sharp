@@ -1,0 +1,16 @@
+D:\programiranje\C#\dva_broja\bin\Debug\net10.0\dva_broja.exe
+D:\programiranje\C#\dva_broja\bin\Debug\net10.0\dva_broja.deps.json
+D:\programiranje\C#\dva_broja\bin\Debug\net10.0\dva_broja.runtimeconfig.json
+D:\programiranje\C#\dva_broja\bin\Debug\net10.0\dva_broja.runtimeconfig.dev.json
+D:\programiranje\C#\dva_broja\bin\Debug\net10.0\dva_broja.dll
+D:\programiranje\C#\dva_broja\bin\Debug\net10.0\dva_broja.pdb
+D:\programiranje\C#\dva_broja\obj\Debug\net10.0\dva_broja.GeneratedMSBuildEditorConfig.editorconfig
+D:\programiranje\C#\dva_broja\obj\Debug\net10.0\dva_broja.AssemblyInfoInputs.cache
+D:\programiranje\C#\dva_broja\obj\Debug\net10.0\dva_broja.AssemblyInfo.cs
+D:\programiranje\C#\dva_broja\obj\Debug\net10.0\dva_broja.csproj.CoreCompileInputs.cache
+D:\programiranje\C#\dva_broja\obj\Debug\net10.0\dva_broja.dll
+D:\programiranje\C#\dva_broja\obj\Debug\net10.0\refint\dva_broja.dll
+D:\programiranje\C#\dva_broja\obj\Debug\net10.0\dva_broja.pdb
+D:\programiranje\C#\dva_broja\obj\Debug\net10.0\dva_broja.genruntimeconfig.cache
+D:\programiranje\C#\dva_broja\obj\Debug\net10.0\ref\dva_broja.dll
+D:\programiranje\C#\dva_broja\obj\Debug\net10.0\dva_broja.csproj.Up2Date
