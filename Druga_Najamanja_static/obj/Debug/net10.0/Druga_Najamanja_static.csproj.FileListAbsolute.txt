@@ -1,0 +1,16 @@
+D:\programiranje\C#\Druga_Najamanja_static\bin\Debug\net10.0\Druga_Najamanja_static.exe
+D:\programiranje\C#\Druga_Najamanja_static\bin\Debug\net10.0\Druga_Najamanja_static.deps.json
+D:\programiranje\C#\Druga_Najamanja_static\bin\Debug\net10.0\Druga_Najamanja_static.runtimeconfig.json
+D:\programiranje\C#\Druga_Najamanja_static\bin\Debug\net10.0\Druga_Najamanja_static.runtimeconfig.dev.json
+D:\programiranje\C#\Druga_Najamanja_static\bin\Debug\net10.0\Druga_Najamanja_static.dll
+D:\programiranje\C#\Druga_Najamanja_static\bin\Debug\net10.0\Druga_Najamanja_static.pdb
+D:\programiranje\C#\Druga_Najamanja_static\obj\Debug\net10.0\Druga_Najamanja_static.GeneratedMSBuildEditorConfig.editorconfig
+D:\programiranje\C#\Druga_Najamanja_static\obj\Debug\net10.0\Druga_Najamanja_static.AssemblyInfoInputs.cache
+D:\programiranje\C#\Druga_Najamanja_static\obj\Debug\net10.0\Druga_Najamanja_static.AssemblyInfo.cs
+D:\programiranje\C#\Druga_Najamanja_static\obj\Debug\net10.0\Druga_Najamanja_static.csproj.CoreCompileInputs.cache
+D:\programiranje\C#\Druga_Najamanja_static\obj\Debug\net10.0\Druga_Najamanja_static.dll
+D:\programiranje\C#\Druga_Najamanja_static\obj\Debug\net10.0\refint\Druga_Najamanja_static.dll
+D:\programiranje\C#\Druga_Najamanja_static\obj\Debug\net10.0\Druga_Najamanja_static.pdb
+D:\programiranje\C#\Druga_Najamanja_static\obj\Debug\net10.0\Druga_Najamanja_static.genruntimeconfig.cache
+D:\programiranje\C#\Druga_Najamanja_static\obj\Debug\net10.0\ref\Druga_Najamanja_static.dll
+D:\programiranje\C#\Druga_Najamanja_static\obj\Debug\net10.0\Druga_Na.14327175.Up2Date
